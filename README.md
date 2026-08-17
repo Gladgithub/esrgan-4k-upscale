@@ -1,4 +1,4 @@
-# esrgan-skill
+# esrgan-4k-upscale
 
 Two scripts that upscale video with Real-ESRGAN and then deliberately put some of the original
 back, because raw Real-ESRGAN output on real footage looks like plastic. `upscale.sh` does a
@@ -133,8 +133,8 @@ xattr -dr com.apple.quarantine /path/to/realesrgan-ncnn-vulkan-dir
 Then:
 
 ```bash
-git clone https://github.com/Gladgithub/esrgan-skill.git
-cd esrgan-skill
+git clone https://github.com/Gladgithub/esrgan-4k-upscale.git
+cd esrgan-4k-upscale
 chmod +x scripts/upscale.sh          # only needed if you downloaded a zip
 export RESRGAN_BIN=/path/to/realesrgan-ncnn-vulkan
 ```
@@ -331,7 +331,7 @@ ignores them; anything you write yourself may not.
 ## Install as a Claude Skill
 
 ```bash
-git clone https://github.com/Gladgithub/esrgan-skill.git ~/.claude/skills/esrgan-skill
+git clone https://github.com/Gladgithub/esrgan-4k-upscale.git ~/.claude/skills/esrgan-4k-upscale
 ```
 
 `SKILL.md` at the repo root is what Claude reads. After that you can ask in plain language —

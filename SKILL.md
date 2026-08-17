@@ -1,6 +1,8 @@
 ---
-name: esrgan-skill
+name: esrgan-4k-upscale
 description: Upscale video with Real-ESRGAN plus a de-plasticize finish that blends the original back over the model output, so the result reads as photographed rather than rendered. Use when asked to upscale, enlarge, or raise the resolution of a video to 4K or 2K, to fix waxy/plastic/over-smoothed AI upscaling, or to re-upscale only the shots that changed and splice them frame-exactly into an existing high-res master.
+metadata:
+  version: 1.0.0
 ---
 
 # Video upscaling with a de-plasticize finish
