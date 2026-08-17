@@ -31,7 +31,7 @@
 #                  {in_dir} {out_dir} {model} {scale} {models_dir} {fmt}
 #                  e.g. UPSCALER_CMD='my-upscaler --src {in_dir} --dst {out_dir} -s {scale}'
 #                  Each placeholder is substituted as a single shell-quoted token.
-#   FRAME_FMT      extracted frame format, png or jpg (default png — jpg is ~8x smaller
+#   FRAME_FMT      extracted frame format, png or jpg (default png — jpg is ~5x smaller
 #                  and costs you a generation of chroma detail before ESRGAN ever runs)
 #   UP_FMT         format the upscaler writes (default jpg)
 #   AUDIO_CODEC    default "copy"; falls back to aac 192k automatically if copy fails
