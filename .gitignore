@@ -1,0 +1,24 @@
+# Scratch directories the scripts create. Both clean up after themselves on exit and on
+# Ctrl-C, but a kill -9 or a full disk leaves these behind, and they are large.
+upscale_work.*/
+patch_*/
+
+# Test and output media. Nothing in this repo should ever ship a video file.
+*.mp4
+*.mov
+*.mkv
+*.m4v
+*.webm
+*.wav
+*.mp3
+*.aac
+
+# Extracted frames, if anyone points --workroot at the repo
+*.png
+*.jpg
+*.jpeg
+
+__pycache__/
+*.pyc
+
+.DS_Store
